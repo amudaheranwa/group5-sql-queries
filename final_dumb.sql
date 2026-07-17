@@ -44,7 +44,11 @@ CREATE TABLE Classroom(
 -- =====================================================================
 
 -- Inserts rows into Classroom
+INSERT INTO Classroom (classroom_id, room_number, building, capacity)
+VALUES (1,'101', 'Main Block', 30);
 
+INSERT INTO Classroom (classroom_id, room_number, building, capacity)
+VALUES (2, '102', 'Main Block', 25);
 
 -- Inserts rows into Students
 
